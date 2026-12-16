@@ -1,4 +1,4 @@
-# empire-pack-python-lateral-movement
+# simaptic-pack-python-lateral-movement
 
 Python lateral movement and exploit modules
 
